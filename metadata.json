@@ -1,0 +1,6 @@
+{
+  "name": "Shree Dev Developers",
+  "description": "Ultra-premium luxury real estate developer platform featuring curated residential plots, interactive masterplan explorer, ROI calculator, and VIP site visit booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
